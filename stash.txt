@@ -1,0 +1,3 @@
+some stashing informat
+
+feature2 commit

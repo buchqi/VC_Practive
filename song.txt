@@ -1,3 +1,7 @@
 some new line 
 
 add tag
+
+change fo stash
+
+feature 2 commit
